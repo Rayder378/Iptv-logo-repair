@@ -4,9 +4,9 @@
 
 - **Entrada:** URL configurada en M3U_URL
 - **Canales analizados:** 138
-- **Logos reparados o añadidos (incluye URL manual):** 16
-- **Logos funcionales conservados:** 29
-- **Canales sin reparar o con logo retirado manualmente:** 93
+- **Logos reparados o añadidos (incluye URL manual):** 14
+- **Logos funcionales conservados:** 30
+- **Canales sin reparar o con logo retirado manualmente:** 94
 
 > La verificación confirma que la URL entrega un archivo con firma de imagen; no garantiza por sí sola que el logo represente visualmente el canal correcto.
 > Cuando existe `group-title`, se usa como contexto de país o categoría para desempatar coincidencias; nunca se usa el grupo por sí solo para inventar la identidad del canal.
@@ -38,30 +38,6 @@
 - **Logo:** https://i.imgur.com/T07gvEb.png
 - **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: nombre/alias exacto registrado: Discovery Theater HD
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Discovery%20Theater%20HD)
-
-### Distrito Comedia
-
-![Logo de Distrito Comedia](https://jaruba.github.io/channel-logos/export/transparent-color/9qOOQy1cVCs84SE18ivIWpL8Mqc.png)
-
-- **Estado:** reparado
-- **Identificación:** nombre/alias exacto registrado: Distrito Comedia
-- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Distrito%20Comedia%20logo%20canal%20png)
-- **Fuente/resultado:** Jaruba: coincidencia exacta 'distrito comedia'; imagen verificada: válido (image/png); identificación: nombre/alias exacto registrado: Distrito Comedia
-- **Logo:** https://jaruba.github.io/channel-logos/export/transparent-color/9qOOQy1cVCs84SE18ivIWpL8Mqc.png
-- **Detalle:** Jaruba: coincidencia exacta 'distrito comedia'; imagen verificada: válido (image/png); identificación: nombre/alias exacto registrado: Distrito Comedia
-- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Distrito%20Comedia)
-
-### El Gourmet HD
-
-![Logo de El Gourmet HD](https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png)
-
-- **Estado:** logo añadido
-- **Identificación:** nombre/alias exacto registrado: El Gourmet HD
-- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=El%20Gourmet%20HD%20logo%20canal%20png)
-- **Fuente/resultado:** iptv-org: reemplazo verificado: válido (image/png); identificación: nombre/alias exacto registrado: El Gourmet HD
-- **Logo:** https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png
-- **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: nombre/alias exacto registrado: El Gourmet HD
-- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20El%20Gourmet%20HD)
 
 ### FOX SPORT PREMIUM
 
@@ -111,6 +87,18 @@
 - **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: nombre/alias exacto registrado: Las Estrellas HD
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Las%20Estrellas%20HD)
 
+### Nat Geo HD
+
+![Logo de Nat Geo HD](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png)
+
+- **Estado:** logo añadido
+- **Identificación:** nombre/alias exacto registrado: Nat Geo HD
+- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Nat%20Geo%20HD%20logo%20canal%20png)
+- **Fuente/resultado:** iptv-org: reemplazo verificado: válido (image/png); identificación: nombre/alias exacto registrado: Nat Geo HD
+- **Logo:** https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png
+- **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: nombre/alias exacto registrado: Nat Geo HD
+- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Nat%20Geo%20HD)
+
 ### Nick Music
 
 ![Logo de Nick Music](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NickMusic_Logo_%282023%29.png/960px-NickMusic_Logo_%282023%29.png)
@@ -146,18 +134,6 @@
 - **Logo:** https://i.imgur.com/GKc7RFz.png
 - **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: similitud 97% con nombre registrado 'stingray iconcerts' a partir de 'Stingray Concerts HD'
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Stingray%20Concerts%20HD)
-
-### Studio Universal HD
-
-![Logo de Studio Universal HD](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png)
-
-- **Estado:** logo añadido
-- **Identificación:** similitud 82% con nombre registrado 'studio universal africa' a partir de 'Studio Universal HD'
-- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Studio%20Universal%20HD%20logo%20canal%20png)
-- **Fuente/resultado:** iptv-org: reemplazo verificado: válido (image/png); identificación: similitud 82% con nombre registrado 'studio universal africa' a partir de 'Studio Universal HD'
-- **Logo:** https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png
-- **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: similitud 82% con nombre registrado 'studio universal africa' a partir de 'Studio Universal HD'
-- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Studio%20Universal%20HD)
 
 ### TNT Series HD
 
@@ -209,6 +185,9 @@
 - **Cartoon Network HD** — ![Logo de Cartoon Network HD](https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Cartoon%20Network%20HD)
   - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Cartoon%20Network%20HD%20logo%20canal%20png)
+- **Distrito Comedia** — ![Logo de Distrito Comedia](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png)
+  - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Distrito%20Comedia)
+  - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Distrito%20Comedia%20logo%20canal%20png)
 - **Enlace** — ![Logo de Enlace](https://i.imgur.com/YwUVTmS.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Enlace)
 - **Europa Europa** — ![Logo de Europa Europa](https://i.imgur.com/w5SOfyJ.png)
@@ -229,6 +208,9 @@
 - **Golden Edge** — ![Logo de Golden Edge](https://i.imgur.com/SlSbcp3.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Golden%20Edge)
   - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Golden%20Edge%20logo%20canal%20png)
+- **History Channel HD** — ![Logo de History Channel HD](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png)
+  - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20History%20Channel%20HD)
+  - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=History%20Channel%20HD%20logo%20canal%20png)
 - **ID HD** — ![Logo de ID HD](https://i.imgur.com/o9SpbMI.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20ID%20HD)
 - **KARIBEÑA** — ![Logo de KARIBEÑA](https://i.imgur.com/cgHjg1e.png)
@@ -261,8 +243,6 @@
   - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=RPP%20logo%20canal%20png)
 - **Sextreme** — ![Logo de Sextreme](https://i.imgur.com/jWsW2Rd.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Sextreme)
-- **Telemundo** — ![Logo de Telemundo](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/960px-Telemundo_logo_2018.svg.png)
-  - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Telemundo)
 - **Tooncast** — ![Logo de Tooncast](https://i.imgur.com/3yXRbQy.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Tooncast)
 - **USA** — ![Logo de USA](https://i.imgur.com/5WBWruX.png)
@@ -539,6 +519,13 @@
 - **Logo actual:** No tenía logo
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20EWTN)
 
+### El Gourmet HD
+
+- **Motivo:** No se encontró logo API verificable. Candidato iptv-org rechazado: HTTP 429
+- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=El%20Gourmet%20HD%20logo%20canal%20png)
+- **Logo actual:** No tenía logo
+- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20El%20Gourmet%20HD)
+
 ### FMH FAMILY
 
 - **Motivo:** No se pudo identificar de forma fiable 'FMH FAMILY'; no se cambió el nombre ni se inventó un logo.
@@ -637,13 +624,6 @@
 - **Logo actual:** No tenía logo
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20History%202)
 
-### History Channel HD
-
-- **Motivo:** No se pudo identificar de forma fiable 'History Channel HD'; tvg-name='History' tampoco permitió identificarlo; no se cambió el nombre ni se inventó un logo.
-- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=History%20Channel%20HD%20logo%20canal%20png)
-- **Logo actual:** https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png
-- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20History%20Channel%20HD)
-
 ### Home & Health HD
 
 - **Motivo:** No se pudo identificar de forma fiable 'Home & Health HD'; no se cambió el nombre ni se inventó un logo.
@@ -728,13 +708,6 @@
 - **Logo actual:** No tenía logo
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20NUEVO%20TIEMPO)
 
-### Nat Geo HD
-
-- **Motivo:** No se encontró logo API verificable. Candidato iptv-org rechazado: HTTP 429
-- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Nat%20Geo%20HD%20logo%20canal%20png)
-- **Logo actual:** No tenía logo
-- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Nat%20Geo%20HD)
-
 ### Nick Jr.
 
 - **Motivo:** No se pudo identificar de forma fiable 'Nick Jr.'; no se cambió el nombre ni se inventó un logo.
@@ -812,6 +785,13 @@
 - **Logo actual:** No tenía logo
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Space%20HD)
 
+### Studio Universal HD
+
+- **Motivo:** No se encontró logo API verificable. Candidato iptv-org rechazado: HTTP 429
+- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Studio%20Universal%20HD%20logo%20canal%20png)
+- **Logo actual:** No tenía logo
+- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Studio%20Universal%20HD)
+
 ### TCM
 
 - **Motivo:** No se pudo identificar de forma fiable 'TCM'; no se cambió el nombre ni se inventó un logo.
@@ -874,6 +854,13 @@
 
 - **Logo actual:** No tenía logo
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Telef%C3%98)
+
+### Telemundo
+
+- **Motivo:** No se pudo identificar de forma fiable 'Telemundo'; tvg-name='Telemundo' tampoco permitió identificarlo; no se cambió el nombre ni se inventó un logo.
+
+- **Logo actual:** https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/960px-Telemundo_logo_2018.svg.png
+- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Telemundo)
 
 ### Tlnovelas
 
