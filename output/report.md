@@ -4,9 +4,9 @@
 
 - **Entrada:** URL configurada en M3U_URL
 - **Canales analizados:** 138
-- **Logos reparados o añadidos (incluye URL manual):** 14
+- **Logos reparados o añadidos (incluye URL manual):** 13
 - **Logos funcionales conservados:** 30
-- **Canales sin reparar o con logo retirado manualmente:** 94
+- **Canales sin reparar o con logo retirado manualmente:** 95
 
 > La verificación confirma que la URL entrega un archivo con firma de imagen; no garantiza por sí sola que el logo represente visualmente el canal correcto.
 > Cuando existe `group-title`, se usa como contexto de país o categoría para desempatar coincidencias; nunca se usa el grupo por sí solo para inventar la identidad del canal.
@@ -50,18 +50,6 @@
 - **Logo:** https://i.imgur.com/3lOZWeD.png
 - **Detalle:** iptv-org: reemplazo verificado: válido (image/png); identificación: similitud 97% con nombre registrado 'fox sports premium' a partir de 'FOX SPORT PREMIUM'
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20FOX%20SPORT%20PREMIUM)
-
-### HBO Mundi
-
-![Logo de HBO Mundi](https://jaruba.github.io/channel-logos/export/transparent-color/pSxGvTt7LVcjx0ST1bbThigqMOY.png)
-
-- **Estado:** reparado
-- **Identificación:** nombre/alias exacto registrado: HBO Mundi
-- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=HBO%20Mundi%20logo%20canal%20png)
-- **Fuente/resultado:** Jaruba: coincidencia exacta 'hbo mundi'; imagen verificada: válido (image/png); identificación: nombre/alias exacto registrado: HBO Mundi
-- **Logo:** https://jaruba.github.io/channel-logos/export/transparent-color/pSxGvTt7LVcjx0ST1bbThigqMOY.png
-- **Detalle:** Jaruba: coincidencia exacta 'hbo mundi'; imagen verificada: válido (image/png); identificación: nombre/alias exacto registrado: HBO Mundi
-- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20HBO%20Mundi)
 
 ### HBO XTREME HD
 
@@ -208,6 +196,9 @@
 - **Golden Edge** — ![Logo de Golden Edge](https://i.imgur.com/SlSbcp3.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Golden%20Edge)
   - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=Golden%20Edge%20logo%20canal%20png)
+- **HBO Mundi** — ![Logo de HBO Mundi](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png)
+  - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20HBO%20Mundi)
+  - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=HBO%20Mundi%20logo%20canal%20png)
 - **History Channel HD** — ![Logo de History Channel HD](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20History%20Channel%20HD)
   - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=History%20Channel%20HD%20logo%20canal%20png)
@@ -238,9 +229,6 @@
 - **RAI Italia** — ![Logo de RAI Italia](https://i.imgur.com/1nN4rEP.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20RAI%20Italia)
   - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=RAI%20Italia%20logo%20canal%20png)
-- **RPP** — ![Logo de RPP](https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png)
-  - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20RPP)
-  - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=RPP%20logo%20canal%20png)
 - **Sextreme** — ![Logo de Sextreme](https://i.imgur.com/jWsW2Rd.png)
   - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20Sextreme)
 - **Tooncast** — ![Logo de Tooncast](https://i.imgur.com/3yXRbQy.png)
@@ -742,6 +730,13 @@
 - **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=REC%20TV%20logo%20canal%20png)
 - **Logo actual:** No tenía logo
 - **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20REC%20TV)
+
+### RPP
+
+- **Motivo:** No se encontró logo API verificable. Candidato iptv-org rechazado: HTTP 429
+- **Verificar coincidencia en Google Imágenes:** [Buscar logo y comparar](https://www.google.com/search?tbm=isch&q=RPP%20logo%20canal%20png)
+- **Logo actual:** https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png
+- **Corrección manual:** [Gestionar logo (solo admin/colaboradores)](https://github.com/Rayder378/Iptv-logo-repair/actions/workflows/manage-logo.yml?query=Gestionar%20logo%3A%20RPP)
 
 ### SOMOS TV VENEZUELA
 

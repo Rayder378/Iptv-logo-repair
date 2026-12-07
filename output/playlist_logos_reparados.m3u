@@ -123,7 +123,7 @@ http://38.210.3.64:8090/play/a0kp/index.m3u8
 http://38.210.3.64:8090/play/a0h5/index.m3u8
 #EXTINF:-1,HBO HD
 http://38.210.3.64:8090/play/a0h9/index.m3u8
-#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO Mundi" tvg-logo="https://jaruba.github.io/channel-logos/export/transparent-color/pSxGvTt7LVcjx0ST1bbThigqMOY.png",HBO Mundi
+#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO Mundi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",HBO Mundi
 http://38.210.3.64:8090/play/a0p0/index.m3u8
 #EXTINF:-1,HBO Plus
 http://38.210.3.64:8090/play/a0cs/index.m3u8
